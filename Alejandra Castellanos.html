@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitácora de un Desarrollador</title>
+    <style>
+        /* --- ESTILOS GENERALES Y TIPOGRAFÍA --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* Cambiamos la familia de fuentes a una sans-serif limpia */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Una altura de línea (line-height) de 1.7 hace que los textos largos sean fáciles de leer */
+            line-height: 1.7;
+            color: #2c3e50;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background-color: #2c3e50; /* Azul oscuro elegante */
+            color: #ffffff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 800; /* Texto muy grueso para el título principal */
+            letter-spacing: 1px; /* Espaciado entre letras */
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            /* Estilo de fuente en cursiva (italic) para el subtítulo */
+            font-style: italic;
+            color: #bdc3c7;
+        }
+
+        /* --- CONTENEDOR --- */
+        .contenedor {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* --- TABLA DE CONTENIDOS (ÍNDICE) --- */
+        .tabla-contenidos {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            border-top: 4px solid #3498db; /* Detalle en azul brillante */
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .tabla-contenidos h2 {
+            font-size: 1.4rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .tabla-contenidos ul {
+            list-style: none;
+        }
+
+        .tabla-contenidos li {
+            margin-bottom: 10px;
+        }
+
+        .tabla-contenidos a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600; /* Texto seminegrita */
+        }
+
+        .tabla-contenidos a:hover {
+            text-decoration: underline;
+            color: #2980b9;
+        }
+
+        /* --- ENTRADAS DEL BLOG --- */
+        .entrada-blog {
+            background-color: #ffffff;
+            padding: 35px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .entrada-blog h2 {
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .fecha-autor {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .entrada-blog p {
+            margin-bottom: 18px;
+            text-align: justify; /* Alineación justificada para simular un libro o periódico */
+            font-size: 1.05rem;
+        }
+
+        /* Destacar conceptos clave dentro del texto */
+        .resaltado {
+            background-color: #fcf3cf;
+            padding: 2px 6px;
+            font-weight: 600;
+            border-radius: 3px;
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #2c3e50;
+            color: #ffffff;
+            font-size: 0.9rem;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Viaje en la Programación</h1>
+        <p>Documentando mis aprendizajes, retos y victorias en el código.</p>
+    </header>
+
+    <div class="contenedor">
+
+        <nav class="tabla-contenidos">
+            <h2>Entradas recientes</h2>
+            <ul>
+                <li><a href="#entrada1">#01 - Mi primer día en el mundo del desarrollo web</a></li>
+                <li><a href="#entrada2">#02 - El arte de darle estilo a la web con CSS</a></li>
+            </ul>
+        </nav>
+
+        <article id="entrada1" class="entrada-blog">
+            <h2>Mi primer día en el mundo del desarrollo web</h2>
+            <span class="fecha-autor">Publicado el 15 de Mayo de 2026 por [Alejandra Castellanos]</span>
+            
+            <p>¡Hola mundo! Hoy empieza oficialmente mi aventura como programador. Decidí que la mejor manera de mantenerme motivado y medir mi progreso es escribir este blog. El día de hoy aprendí los fundamentos de <span class="resaltado">HTML5</span> (HyperText Markup Language), que es el esqueleto de cualquier sitio web.</p>
+            
+            <p>Al principio me confundía un poco con tantas etiquetas como &lt;header&gt;, &lt;section&gt; y &lt;div&gt;, pero después de escribir mi primer código y ver cómo cobraba vida en la pantalla de mi navegador, todo hizo clic. Es una sensación increíble tener el control total de lo que aparece en la pantalla.</p>
+            
+            <p>Mi meta para esta semana es entender bien cómo conectar diferentes páginas entre sí usando enlaces y cómo estructurar la información usando tablas y listas. ¡Esto es solo el comienzo!</p>
+        </article>
+
+        <article id="entrada2" class="entrada-blog">
+            <h2>El arte de darle estilo a la web con CSS</h2>
+            <span class="fecha-autor">Publicado el 22 de Mayo de 2026 por [Alejandra Castellanos]</span>
+            
+            <p>Si HTML es el esqueleto de una página web, <span class="resaltado">CSS</span> (Cascading Style Sheets) es definitivamente la piel y la ropa. En esta segunda semana he aprendido a transformar páginas que se veían aburridas y grises en sitios web modernos y visualmente atractivos.</p>
+            
+            <p>Lo que más me ha sorprendido es el poder de las propiedades de texto. Modificando simplemente la propiedad <code>line-height</code> (altura de línea), los párrafos se vuelven el doble de cómodos para leer. También aprendí a jugar con <code>font-weight</code> para hacer títulos robustos y pesados, y a usar fuentes de la familia <em>sans-serif</em> para darle un toque limpio y minimalista.</p>
+            
+            <p>Aprender selectores de etiquetas, clases e IDs me costó un par de dolores de cabeza (especialmente recordar cuándo usar el punto corporativo y cuándo el signo de número), pero practicar con proyectos reales como este blog hace que todo sea más fácil de asimilar. ¡Pronto daré el salto al diseño adaptativo!</p>
+        </article>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bitácora de Desarrollo de [Alejandra Castellanos]. Creado con orgullo usando HTML y CSS puro.</p>
+    </footer>
+
+</body>
+</html>
